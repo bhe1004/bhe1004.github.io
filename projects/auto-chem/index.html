@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto-Chem · Bohyeong Pak</title>
+  <meta name="description" content="LLM-Guided Tool-Aware Task and Motion Planning for Chemistry Lab Automation.">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="../../">Bohyeong Pak</a>
+      <ul>
+        <li><a href="../../#projects">Projects</a></li>
+        <li><a href="../../#publications">Publications</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wrap page">
+    <a class="back" href="../../#projects">← All projects</a>
+    <h1>LLM-Guided Tool-Aware Task and Motion Planning for Chemistry Lab Automation</h1>
+    <p class="meta">Bohyeong Pak*, Hyunho Cho*, Sanghyun Kim · Submitted to IEEE Access, 2026 · * Equal contribution</p>
+    <div class="links">
+      <a href="https://rcilab.khu.ac.kr/auto_chem/">Project page &amp; video</a>
+    </div>
+
+    <figure>
+      <img src="../../assets/img/autochem_overview.jpg" alt="Architecture: LLM module, TAMP module, perception module and skill library.">
+      <figcaption>The framework couples language-model reasoning (LLM module) with physical execution (TAMP module), supported by multi-view perception and a robotic skill library.</figcaption>
+    </figure>
+
+    <h2>Problem</h2>
+    <p>Autonomous chemistry labs can speed up material discovery and make experiments reproducible, but current systems use fixed tool setups and struggle to plan motions under orientation and collision constraints. Language-model planners stop at writing a protocol and do not reason about how the robot will carry it out.</p>
+
+    <h2>Approach</h2>
+    <ul>
+      <li>Converts natural-language instructions into validated chemical description language protocols.</li>
+      <li>Infers which end-effector to use and how to rearrange obstacles from the procedure.</li>
+      <li>Estimates the scene with multi-view fiducial markers and optimizes collision-free, constraint-satisfying trajectories in parallel.</li>
+      <li>A sensor-driven skill library handles tool changing and adaptive pouring on a 6-DoF manipulator.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Bohyeong Pak</div>
+  </footer>
+</body>
+</html>

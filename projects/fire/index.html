@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FIRe · Bohyeong Pak</title>
+  <meta name="description" content="FIRe: Force-Informed Residual Policy for Contact-Rich Manipulation with Vision-Language-Action Models.">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="../../">Bohyeong Pak</a>
+      <ul>
+        <li><a href="../../#projects">Projects</a></li>
+        <li><a href="../../#publications">Publications</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wrap page">
+    <a class="back" href="../../#projects">← All projects</a>
+    <h1>FIRe: Force-Informed Residual Policy for Contact-Rich Manipulation with Vision-Language-Action Models</h1>
+    <p class="meta">Bohyeong Pak*, Hyunho Cho*, Haeseong Lee, Sanghyun Kim · Submitted to IEEE RA-L, 2026 · * Equal contribution</p>
+    <div class="links">
+      <a href="https://github.com/RCILab/FIRe">Code</a>
+    </div>
+
+    <figure>
+      <img src="../../assets/img/fire_overview.jpg" alt="Top: VLA-only policy fails the assembly. Bottom: FIRe succeeds.">
+      <figcaption>Without the residual (top) the VLA-only policy fails; with FIRe's force-aware residual (bottom) the contact-rich assembly succeeds.</figcaption>
+    </figure>
+
+    <h2>Problem</h2>
+    <p>Vision-language-action (VLA) models can plan a manipulation task from an image and an instruction, but they act only on what they see. In contact-rich assembly such as peg insertion, gear meshing and nut threading, small misalignments are felt as force long before they are visible, and VLA-only policies jam or miss.</p>
+
+    <h2>Approach</h2>
+    <ul>
+      <li>The VLA stays frozen and keeps planning from vision and language.</li>
+      <li>A residual reinforcement-learning policy watches contact force and adds a small correction at every control step.</li>
+      <li>The residual is trained in simulation (Isaac Lab) on top of several VLA backends and runs zero-shot on a real Franka FR3.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Bohyeong Pak</div>
+  </footer>
+</body>
+</html>

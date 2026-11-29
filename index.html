@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bohyeong Pak</title>
+  <meta name="description" content="Bohyeong Pak — M.S. student in robot learning and contact-rich manipulation at Kyung Hee University (RCILab).">
+  <meta property="og:title" content="Bohyeong Pak">
+  <meta property="og:description" content="Robot learning · Contact-rich manipulation · Kyung Hee University RCILab">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bhe1004.github.io/">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f5fbf'/><text x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>BP</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="./">Bohyeong Pak</a>
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#awards">Awards</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <header class="hero">
+      <div class="avatar" aria-hidden="true">BP</div>
+      <div>
+        <h1>Bohyeong Pak<span class="ko">박보형</span></h1>
+        <p class="role">M.S. Student · <a href="https://rcilab.khu.ac.kr/">Robot Control &amp; Intelligence Lab (RCILab)</a><br>School of Mechanical Engineering, Kyung Hee University</p>
+        <div class="links">
+          <a href="mailto:bhe1004@khu.ac.kr">Email</a>
+          <a href="https://github.com/bhe1004">GitHub</a>
+          <a href="https://rcilab.khu.ac.kr/">Lab</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <p class="lead">I study how robots can learn dexterous, contact-rich manipulation from people. My work combines vision-language-action models with force feedback, task and motion planning, and reinforcement learning, and I take each method from simulation to real robots.</p>
+      <ul class="tags">
+        <li>Robot learning</li>
+        <li>Contact-rich manipulation</li>
+        <li>Vision-language-action models</li>
+        <li>Residual RL</li>
+        <li>Task &amp; motion planning</li>
+        <li>Lab automation</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <a class="card" href="projects/fire/">
+          <img src="assets/img/fire_overview.jpg" alt="FIRe overview: VLA-only policy fails at assembly, FIRe succeeds" loading="lazy">
+          <div>
+            <h3>FIRe: Force-Informed Residual Policy</h3>
+            <p>A force-aware residual RL policy on top of a vision-language-action model for peg insertion, gear meshing and nut threading. Trained in simulation, deployed zero-shot on a real Franka FR3.</p>
+            <span class="more">Read more →</span>
+          </div>
+        </a>
+        <a class="card" href="projects/auto-chem/">
+          <img src="assets/img/autochem_poster.jpg" alt="Robot arm performing a chemistry lab task" loading="lazy">
+          <div>
+            <h3>Auto-Chem: LLM-Guided Chemistry Lab Automation</h3>
+            <p>Turns natural-language lab instructions into validated protocols, chooses tools, and plans collision-free robot motions for chemistry experiments on a 6-DoF arm.</p>
+            <span class="more">Read more →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <ul class="pubs">
+        <li>
+          <div class="title">FIRe: Force-Informed Residual Policy for Contact-Rich Manipulation with Vision-Language-Action Models</div>
+          <div class="authors"><span class="me">Bohyeong Pak*</span>, Hyunho Cho*, Haeseong Lee, Sanghyun Kim</div>
+          <div class="venue">Submitted to IEEE Robotics and Automation Letters (RA-L), 2026 <a href="https://github.com/RCILab/FIRe">Code</a></div>
+        </li>
+        <li>
+          <div class="title">LLM-Guided Tool-Aware Task and Motion Planning for Chemistry Lab Automation</div>
+          <div class="authors"><span class="me">Bohyeong Pak*</span>, Hyunho Cho*, Sanghyun Kim</div>
+          <div class="venue">Submitted to IEEE Access, 2026 <a href="https://rcilab.khu.ac.kr/auto_chem/">Project page</a></div>
+        </li>
+      </ul>
+      <p class="authors" style="color:var(--muted);font-size:14px;margin:12px 0 0">* Equal contribution</p>
+    </section>
+
+    <section id="awards">
+      <h2>Awards &amp; Patents</h2>
+      <ul class="simple">
+        <li><span class="yr">2026</span><span>Best Paper Award, Dynamics, Control and Robotics Division, Korean Society of Mechanical Engineers (KSME) — co-recipient</span></li>
+        <li><span class="yr">Patent</span><span>Apparatus and method for autonomously performing chemistry experiments (Korean patent, registered) — co-inventor</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Bohyeong Pak · Last updated November 2026</div>
+  </footer>
+</body>
+</html>
