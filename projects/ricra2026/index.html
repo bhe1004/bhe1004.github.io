@@ -4,8 +4,76 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>RICRA 2026</title>
+  <title>Diffeomorphic Transforms of Stable Dynamical Systems on the Closed-Chain Manifold</title>
+  <meta name="description" content="Videos for the RICRA 2026 poster: two arms carry one object with a closed chain.">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <style>
+    .page h1 { margin-top: 34px; }
+    .page .authors { margin: 0; font-weight: 600; }
+    .page .meta { font-size: 15px; margin: 2px 0 20px; }
+    .page section { padding: 26px 0 10px; margin-top: 26px; }
+    .page video { width: 100%; height: auto; display: block; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); }
+    .page .fr3 { aspect-ratio: 1936 / 540; }
+    .page .wide { aspect-ratio: 16 / 9; }
+    .page figure { margin: 14px 0 0; }
+    .page figcaption { font-size: 15px; margin-top: 10px; }
+    .page .r { color: #d3210f; font-weight: 600; }
+    @media (prefers-color-scheme: dark) { .page .r { color: #ff7a6b; } }
+    @media (max-width: 640px) { .page .fr3 { aspect-ratio: 960 / 1096; } }
+  </style>
 </head>
 <body>
+  <main class="wrap page">
+    <h1>Diffeomorphic Transforms of Stable Dynamical Systems on the Closed-Chain Manifold</h1>
+    <p class="authors">Bohyeong Pak<sup>*</sup>, Minhyeong Kang<sup>*</sup>, Sanghyun Kim<sup>†</sup></p>
+    <p class="meta">Robot Control and Intelligence Laboratory, Kyung Hee University<br>
+      RICRA 2026 poster, December 30, 2026<br>
+      <sup>*</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding author</p>
+
+    <p class="lead">When two arms carry one object, the hands must keep a fixed pose to each other: a closed chain. Our method turns one demonstration into a stable dynamical system that keeps this chain and adapts in real time to a new goal or an obstacle. All videos show simulations.</p>
+
+    <section>
+      <h2>Two FR3 arms</h2>
+      <figure>
+        <video class="fr3" autoplay muted loop playsinline controls preload="metadata" aria-label="Two FR3 arms carry a tray over a block: Zhi et al. 2022 and our method at the same time">
+          <source media="(max-width: 640px)" src="videos/fr3_tall.mp4" type="video/mp4">
+          <source src="videos/fr3.mp4" type="video/mp4">
+        </video>
+        <figcaption>A tray is carried over a block that was not there in the demonstration. With the joint-space transform of Zhi et al. (L4DC 2022), the hands drift up to 22&nbsp;cm apart; the <span class="r">red line</span> shows the gap. With our method, both hands stay at their grasps. Real time.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Humanoid</h2>
+      <figure>
+        <video class="wide" autoplay muted loop playsinline controls preload="metadata" poster="videos/h1_2.jpg" aria-label="A Unitree H1-2 carries a box through a window">
+          <source src="videos/h1_2.mp4" type="video/mp4">
+        </video>
+        <figcaption>A Unitree H1&#8209;2 carries a 20&nbsp;cm box through a 34&nbsp;cm window. Same method, 15 joints. Real time.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Two humanoids</h2>
+      <figure>
+        <video class="wide" autoplay muted loop playsinline controls preload="metadata" poster="videos/g1.jpg" aria-label="Two Unitree G1 walk and carry one box over a table and past a pillar">
+          <source src="videos/g1.mp4" type="video/mp4">
+        </video>
+        <figcaption>Two Unitree G1 carry a 2&nbsp;kg box over a table and past a pillar. Our method moves both robots and their four arms together; a public walking policy makes the steps, and the arms compensate for the sway of walking. Twice the real speed.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Robot Control and Intelligence Laboratory, Kyung Hee University</div>
+  </footer>
+  <script>
+    // the cover of the first video follows the layout; videos play only while they are on the screen
+    const narrow = matchMedia("(max-width: 640px)"), fr3 = document.querySelector(".fr3");
+    fr3.poster = narrow.matches ? "videos/fr3_tall.jpg" : "videos/fr3.jpg";
+    narrow.addEventListener("change", () => { fr3.poster = narrow.matches ? "videos/fr3_tall.jpg" : "videos/fr3.jpg"; fr3.load(); });
+    const seen = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: 0.2 });
+    document.querySelectorAll("video").forEach(v => seen.observe(v));
+  </script>
 </body>
 </html>
